@@ -37,3 +37,7 @@ h3 {
   width: 100%;
   box-sizing: border-box;
 }
+
+nav ul li {
+  margin: 10px
+}
